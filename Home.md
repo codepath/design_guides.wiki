@@ -16,4 +16,4 @@ If you want to **contribute to this guide**, please read the [[Contributing Guid
 
 **Totally new to Design?** Start here.
 
-* [[Beginning Design Resources]]
+* [Beginning Design Resources](beginning-resources)
