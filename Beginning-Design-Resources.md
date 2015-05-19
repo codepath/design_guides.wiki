@@ -35,4 +35,4 @@ Here are some time-saving resources to use in your app.
 * [Design Details by Brian Lovin](http://blog.brianlovin.com/design-details/): Great for animations
 * [Pttrns](http://pttrns.com/?did=1): Has basically everything, sorted by type of interaction, no animations
 * [http://userflowpatterns.com/](): Sorted by type of interaction, shows animations
-* [Capptivate](http://capptivate.co/): Made by fellow codepather, shows 
+* [Capptivate](http://capptivate.co/): Made by fellow codepather
