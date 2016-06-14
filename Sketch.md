@@ -42,12 +42,14 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 
 ## Introduction:
 ### 1. Environment
-![a00](https://cloud.githubusercontent.com/assets/4413445/15921604/64515b02-2dd7-11e6-9b93-6cc0a6b09993.png)
+
+<img src="https://cloud.githubusercontent.com/assets/4413445/15921604/64515b02-2dd7-11e6-9b93-6cc0a6b09993.png" width="720">
 - Toolbar- common controls for the interface
 - Navigator - allows you to navigate between pages and control layers
 - Inspector- provides controls for the selected object.
 
-![edit_tool_bar](https://cloud.githubusercontent.com/assets/4413445/16030416/92d7dc4a-31a5-11e6-9c16-a7d0c1c42e1d.gif)
+
+![](edit_tool_bar](https://cloud.githubusercontent.com/assets/4413445/16030416/92d7dc4a-31a5-11e6-9c16-a7d0c1c42e1d.gif)
 
 
 ###2. Element:
@@ -65,4 +67,65 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 - Text
 - Image
 
+## Walkthrough:
 
+<img src="https://cloud.githubusercontent.com/assets/4413445/16030859/568fe9f8-31aa-11e6-8442-7a43d7433ea3.png" width="375">
+
+
+### 1. Create a new file
+ (Learn more about workspace:  https://www.youtube.com/watch?v=fndq5vWZTy8&index=2&list=PLLnpHn493BHE6UIsdKYlS5zu-ZYvx22CS)
+
+###2. Using Plugin
+Sketch Runner: Command+ ’
+
+###3. Set Up
+
+- Create a new file: Command+N
+- Create a new Artboard: A
+- Make grid
+
+  - Sketch Runner > Grid Setting 
+  - Control+G to show/hide grid
+
+![makegrid](https://cloud.githubusercontent.com/assets/4413445/16031027/c486a996-31ab-11e6-878d-ff0f3a90415e.gif)
+
+4. Status bar 
+Copy from the template
+
+<img width="500" alt="template" src="https://cloud.githubusercontent.com/assets/4413445/16031105/8e9b2144-31ac-11e6-94e1-fc9eb0d7d5f9.png">
+
+5. Banner
+- Create Shape or **R**
+
+<img width="500" alt="shape" src="https://cloud.githubusercontent.com/assets/4413445/16031133/bde23398-31ac-11e6-9994-bf30c88b524f.png">
+
+- Apply Color 
+
+![appcolor](https://cloud.githubusercontent.com/assets/4413445/16031269/17f0adaa-31ae-11e6-929e-d9a6c5da40fe.gif)
+
+Add Text TTor **T**
+
+<img width="497" alt="text" src="https://cloud.githubusercontent.com/assets/4413445/16031280/41797d82-31ae-11e6-9f0d-d7028f696acf.png">
+
+### 6. list
+- Create Shape
+
+![createshape](https://cloud.githubusercontent.com/assets/4413445/16031329/cabca344-31ae-11e6-965d-7fbb90b73cca.gif)
+- Cteate Text
+- Group Object: Cmd + **G**
+
+![groupobject](https://cloud.githubusercontent.com/assets/4413445/16031396/74d8eefa-31af-11e6-8b63-d627ad8dd93d.gif)
+- Duplicate Object: Opt + Drag
+- Distribute evenly
+
+
+### 7. Nav
+
+- Create Shape
+- Create Text
+- Align Object
+
+![alignelement](https://cloud.githubusercontent.com/assets/4413445/16031442/02542af6-31b0-11e6-90f3-cf01666b94af.gif)
+- Place Image with Craft
+
+![craft_placeimage](https://cloud.githubusercontent.com/assets/4413445/16031464/55797f38-31b0-11e6-9d88-47d4a18e5fd4.gif)
