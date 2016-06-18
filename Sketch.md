@@ -48,9 +48,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 - Navigator - allows you to navigate between pages and control layers
 - Inspector- provides controls for the selected object.
 
-
-![](edit_tool_bar](https://cloud.githubusercontent.com/assets/4413445/16030416/92d7dc4a-31a5-11e6-9c16-a7d0c1c42e1d.gif)
-
+![edit_tool_bar](https://cloud.githubusercontent.com/assets/4413445/16030416/92d7dc4a-31a5-11e6-9c16-a7d0c1c42e1d.gif)
 
 ###2. Element:
 
@@ -138,11 +136,15 @@ Add Text TTor **T**
 
 ### 9. Measure & Specs
 - Sketch Measure
+
 ![687474703a2f2f75746f6d2e64657369676e2f6d6561737572652f3235362e706e67](https://cloud.githubusercontent.com/assets/4413445/16173052/601a4a10-354a-11e6-9f16-320a9b6e95ac.png)
+
 [Sketch Measure](https://github.com/utom/sketch-measure)
 
 - Zeplin
-![zeplin-logo](https://cloud.githubusercontent.com/assets/4413445/16173090/1f994fc6-354b-11e6-9ca8-6936b7c3bcf8.png)
+
+<img src="https://cloud.githubusercontent.com/assets/4413445/16173090/1f994fc6-354b-11e6-9ca8-6936b7c3bcf8.png" width="400">
+
 [Zeplin](https://zeplin.io/)
 
 
