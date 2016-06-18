@@ -129,3 +129,23 @@ Add Text TTor **T**
 - Place Image with Craft
 
 ![craft_placeimage](https://cloud.githubusercontent.com/assets/4413445/16031464/55797f38-31b0-11e6-9d88-47d4a18e5fd4.gif)
+
+### 8. Using Mask
+- Mask with Shape
+- Alpha Masks
+![masks 2x](https://cloud.githubusercontent.com/assets/4413445/16173042/3f6e52d4-354a-11e6-90ba-b2a0ff56c0b6.png)
+[Sketch Mask](https://www.sketchapp.com/learn/documentation/04-shapes/4-masking.html)
+
+### 9. Measure & Specs
+- Sketch Measure
+![687474703a2f2f75746f6d2e64657369676e2f6d6561737572652f3235362e706e67](https://cloud.githubusercontent.com/assets/4413445/16173052/601a4a10-354a-11e6-9f16-320a9b6e95ac.png)
+[Sketch Measure](https://github.com/utom/sketch-measure)
+
+- Zeplin
+![zeplin-logo](https://cloud.githubusercontent.com/assets/4413445/16173090/1f994fc6-354b-11e6-9ca8-6936b7c3bcf8.png)
+[Zeplin](https://zeplin.io/)
+
+
+### 10. Mirror
+![sketch-mirror-01](https://cloud.githubusercontent.com/assets/4413445/16172987/20d8a096-3549-11e6-91b5-ee3a74936176.png)
+[Sketch Mirror](https://www.sketchapp.com/learn/documentation/14-mirror/1-mirror.html)
