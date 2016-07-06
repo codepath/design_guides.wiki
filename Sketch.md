@@ -147,8 +147,7 @@ Sketch is very helpful in measuring objects for implementation.
 
 [Sketch Measure](https://github.com/utom/sketch-measure)
 
-- Zeplin
-Zeplin is an app that allows you to upload sketch files to a separate private repo to share with your team. Also allows for quick and easy inspection of elements.
+- Zeplin is an app that allows you to upload sketch files to a separate private repo to share with your team. Also allows for quick and easy inspection of elements.
 
 <img src="https://cloud.githubusercontent.com/assets/4413445/16173090/1f994fc6-354b-11e6-9ca8-6936b7c3bcf8.png" width="400">
 
