@@ -135,6 +135,8 @@ Add Text TTor **T**
 [Sketch Mask](https://www.sketchapp.com/learn/documentation/04-shapes/4-masking.html)
 
 ### 9. Measure & Specs
+
+Sketch is very helpful in measuring objects for implementation. 
 - Sketch Measure
 
 ![687474703a2f2f75746f6d2e64657369676e2f6d6561737572652f3235362e706e67](https://cloud.githubusercontent.com/assets/4413445/16173052/601a4a10-354a-11e6-9f16-320a9b6e95ac.png)
@@ -142,6 +144,7 @@ Add Text TTor **T**
 [Sketch Measure](https://github.com/utom/sketch-measure)
 
 - Zeplin
+Zeplin is an app that allows you to upload sketch files to a separate private repo to share with your team. Also allows for quick and easy inspection of elements.
 
 <img src="https://cloud.githubusercontent.com/assets/4413445/16173090/1f994fc6-354b-11e6-9ca8-6936b7c3bcf8.png" width="400">
 
