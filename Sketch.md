@@ -11,8 +11,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 
 ###Before the class:
 
-- Download F8 App in Apple Store
-- Install Sketch(Link: https://www.sketchapp.com/)
+- Install the Sketch.app trial (Link: https://www.sketchapp.com/)
 - Install Plugin
   - SketchToolbox(http://sketchtoolbox.com)
   - Craft from Invision (https://www.invisionapp.com/craft)
@@ -29,16 +28,16 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 
 ### Pro:
 
-- Light weight:  It barely weighs 41MB in disk space, compared to Photoshop's 1.6GB.
+- Lightweight:  It barely hits 41MB in disk space, compared to Photoshop's 1.6GB.
 - Supports raster and vector, regardless it is based on pixel or points
 - Designed for UI Design
   - Easy to export (supports 1x, 2x, SVG, etc.)
 
 ### Con:
 
-- Not for pure raster (can edit photos)
-- Only for mac
-- Pen tool is limited, illustration or icon is easier to be done in AI 🎨
+- Not for pure raster (can edit photos, but not well)
+- Only for Mac
+- Pen tool is limited, illustration or icon is easier to be done in Adobe Illustrator 🎨
 
 ## Introduction:
 ### 1. Environment
@@ -74,7 +73,9 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
  (Learn more about workspace:  https://www.youtube.com/watch?v=fndq5vWZTy8&index=2&list=PLLnpHn493BHE6UIsdKYlS5zu-ZYvx22CS)
 
 ###2. Using Plugin
-Sketch Runner: Command+ ’
+Sketch Runner: Command + ’ (single quote)
+
+Sketch Runner (https://vimeo.com/163330657) is a plugin that allows for quick keyboard commands- similar to Alfred or Spotlight for OS X. 
 
 ###3. Set Up
 
@@ -82,7 +83,7 @@ Sketch Runner: Command+ ’
 - Create a new Artboard: A
 - Make grid
 
-  - Sketch Runner > Grid Setting 
+  - Plugins > Sketch Runner > Grid Setting 
   - Control+G to show/hide grid
 
 ![makegrid](https://cloud.githubusercontent.com/assets/4413445/16031027/c486a996-31ab-11e6-878d-ff0f3a90415e.gif)
@@ -128,7 +129,10 @@ Add Text TTor **T**
 
 ![craft_placeimage](https://cloud.githubusercontent.com/assets/4413445/16031464/55797f38-31b0-11e6-9d88-47d4a18e5fd4.gif)
 
-### 8. Using Mask
+
+## Extras
+
+### 8. Using Masks
 - Mask with Shape
 - Alpha Masks
 ![masks 2x](https://cloud.githubusercontent.com/assets/4413445/16173042/3f6e52d4-354a-11e6-90ba-b2a0ff56c0b6.png)
