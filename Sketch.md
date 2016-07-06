@@ -18,7 +18,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
   - Nudg.it (Link: http://nudg.it/)
   - Sketch Runner (Link:http://sketchrunner.com/)
   - Scala Color( https://bjango.com/mac/skalacolor/)
-- Download assets (Link:)
+
 
 ## What is Sketch?
 ### Professional digital design for Mac.
