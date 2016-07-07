@@ -12,7 +12,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 ###Before the class:
 
 - Install the Sketch.app trial (Link: https://www.sketchapp.com/)
-- Install Plugin
+- Install Plugins 
   - SketchToolbox(http://sketchtoolbox.com)
   - Craft from Invision (https://www.invisionapp.com/craft)
   - Nudg.it (Link: http://nudg.it/)
