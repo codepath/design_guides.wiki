@@ -152,7 +152,6 @@ Sketch is very helpful in measuring objects for implementation.
 
 [Zeplin](https://zeplin.io/)
 
-
 ### 10. Mirror
 ![sketch-mirror-01](https://cloud.githubusercontent.com/assets/4413445/16172987/20d8a096-3549-11e6-91b5-ee3a74936176.png)
 [Sketch Mirror](https://www.sketchapp.com/learn/documentation/14-mirror/1-mirror.html)
@@ -162,10 +161,10 @@ Create Symbol
 ![create symbol](https://cloud.githubusercontent.com/assets/4413445/16645118/890ce30c-43d6-11e6-8765-fc3d0433db43.gif)
 
 Insert Symbol
-![insert symbol](https://cloud.githubusercontent.com/assets/4413445/16645128/9df67670-43d6-11e6-91ba-2bd7a33570cb.gif)
+![insert symbol](https://cloud.githubusercontent.com/assets/4413445/16645324/f705c0ee-43d7-11e6-9e37-28f2e4476b2e.gif)
 
 Edit Item from Symbol
-![use symbol](https://cloud.githubusercontent.com/assets/4413445/16645133/ad077c72-43d6-11e6-994c-b23475d36b19.gif)
+![edit symbol](https://cloud.githubusercontent.com/assets/4413445/16645326/fc0197bc-43d7-11e6-96f7-493ffac8221a.gif)
 
 ### 12. Export
 ![export](https://cloud.githubusercontent.com/assets/4413445/16645147/c8cfbc58-43d6-11e6-9ce3-bcae69539474.gif)
