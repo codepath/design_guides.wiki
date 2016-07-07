@@ -21,9 +21,9 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 
 
 ## What is Sketch?
-### Professional digital design for Mac.
+### Professional digital design for the Mac.
 
-- UI design tool
+- Primarily, a UI design tool
 - Mac only
 
 ### Pro:
@@ -31,6 +31,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 - Lightweight:  It barely hits 41MB in disk space, compared to Photoshop's 1.6GB.
 - Supports raster and vector, regardless it is based on pixel or points
 - Designed for UI Design
+  - Grids, Layouts, Symbols, Styles.
   - Easy to export (supports 1x, 2x, SVG, etc.)
 
 ### Con:
@@ -51,7 +52,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 
 ###2. Element:
 
-- Page:A group of artboards, can use to save different versions, such as when you create one app, you have 3 pages: IOS, Android and assets
+- Page: A group of artboards, can use to save different versions, such as when you create one app, you have 3 pages: IOS, Android and assets
 - Artboard: Each artboard is a screen of your app
 - Layer: Each layer is stored an object. 
 
