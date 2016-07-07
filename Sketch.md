@@ -66,7 +66,6 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 
 ## Walkthrough:
 
-<img src="https://cloud.githubusercontent.com/assets/4413445/16030859/568fe9f8-31aa-11e6-8442-7a43d7433ea3.png" width="375">
 
 
 ### 1. Create a new file
