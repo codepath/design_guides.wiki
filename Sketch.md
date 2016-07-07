@@ -111,12 +111,10 @@ Add Text ('Insert' Toolbar Button or **T** )
 - Create Shape
 
 ![createshape](https://cloud.githubusercontent.com/assets/4413445/16031329/cabca344-31ae-11e6-965d-7fbb90b73cca.gif)
-- Cteate Text
 - Group Object: Cmd + **G**
 
 ![groupobject](https://cloud.githubusercontent.com/assets/4413445/16031396/74d8eefa-31af-11e6-8b63-d627ad8dd93d.gif)
 - Duplicate Object: Opt + Drag
-- Distribute evenly
 
 
 ### 7. Nav
