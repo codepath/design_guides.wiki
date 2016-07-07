@@ -52,13 +52,12 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 
 ###2. Element:
 
-- Page: A group of artboards, can use to save different versions, such as when you create one app, you have 3 pages: IOS, Android and assets
+- Page: A group of artboards, can use to save different versions, such as when you create one app, you have 3 pages: iOS, Android and assets
 - Artboard: Each artboard is a screen of your app
 - Layer: Each layer is stored an object. 
 
 ![artboard_page](https://cloud.githubusercontent.com/assets/4413445/16030469/20a97a24-31a6-11e6-9322-a7a251170778.png)
 
-//Artboard, Page & Layers//
 ###3. Objects:
 
 - Shape: Such as banner, button, navigation bar
@@ -76,7 +75,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 ###2. Using Plugin
 Sketch Runner: Command + ’ (single quote)
 
-Sketch Runner (https://vimeo.com/163330657) is a plugin that allows for quick keyboard commands- similar to Alfred or Spotlight for OS X. 
+Sketch Runner (https://vimeo.com/163330657) is a plugin that allows for quick keyboard commands- similar to Alfred or Spotlight for OS X. If you are having trouble finding a command or configuration, most of them are available in the Sketch Runner Input box.
 
 ###3. Set Up
 
