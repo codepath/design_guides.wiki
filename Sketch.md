@@ -18,7 +18,7 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
   - Nudg.it (Link: http://nudg.it/)
   - Sketch Runner (Link:http://sketchrunner.com/)
   - Scala Color( https://bjango.com/mac/skalacolor/)
-
+- Read through the below topics as well as Meng To's [Quick Intro To Sketch](https://designcode.io/sketch) 
 
 ## What is Sketch?
 ### Professional digital design for the Mac.
@@ -59,6 +59,8 @@ The goal of this week is learning how to use Sketch as a layout tool for showing
 ![artboard_page](https://cloud.githubusercontent.com/assets/4413445/16030469/20a97a24-31a6-11e6-9322-a7a251170778.png)
 
 ###3. Objects:
+
+Objects are used to build a mockup. You can use a combination of elements to create a composition- most of the common ones can be found in the toolbar. 
 
 - Shape: Such as banner, button, navigation bar
 - Text
