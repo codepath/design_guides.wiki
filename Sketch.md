@@ -88,7 +88,7 @@ Sketch Runner (https://vimeo.com/163330657) is a plugin that allows for quick ke
 ![makegrid](https://cloud.githubusercontent.com/assets/4413445/16031027/c486a996-31ab-11e6-878d-ff0f3a90415e.gif)
 
 4. Status bar 
-Copy from the template
+Copy from a template - Sketch includes many basic UI templates (iOS apps, for example) that allow you to copy and paste basic buttons and widgets into your document. 
 
 <img width="500" alt="template" src="https://cloud.githubusercontent.com/assets/4413445/16031105/8e9b2144-31ac-11e6-94e1-fc9eb0d7d5f9.png">
 
