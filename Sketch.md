@@ -103,7 +103,7 @@ Copy from a template - Sketch includes many basic UI templates (iOS apps, for ex
 
 ![appcolor](https://cloud.githubusercontent.com/assets/4413445/16031269/17f0adaa-31ae-11e6-929e-d9a6c5da40fe.gif)
 
-Add Text 'T' toolbar button or **T**
+Add Text ('Insert' Toolbar Button or **T** )
 
 <img width="497" alt="text" src="https://cloud.githubusercontent.com/assets/4413445/16031280/41797d82-31ae-11e6-9f0d-d7028f696acf.png">
 
