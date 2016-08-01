@@ -52,9 +52,6 @@ A framer.js document with prefilled animations. Students should break into gorup
 ### Post-Exercise 2 Recap - 10 Minutes
 Go over each of the buttons and possible transitions and animations and discuss the rationales between each one.
 
-## Tools
-[TBD]
-
 ## Rules
 Either way, once you’ve created a world with moving things they should all follow the same rules– how things fall or bounce or glide based on the digital material you’ve assigned and its inherent properties. 
 
@@ -62,6 +59,19 @@ Either way, once you’ve created a world with moving things they should all fol
 
 Once those rules are definied– new rules should be added only after proper vetting and skepticism. Global changes change the inherent nature of everything, like if you added a new physical constant in the real world out of nowhere. Everything is tied together, so be weary of "one-offs”, but at the same time remember that the rules don’t need to be rigid, only consistent.
 
+## Aesthetics, Timing, Easing
+[TBD]
+
 ## Exercise 3 – 15 Minutes
+A framer.js document with prefilled animations. Students should break into groups and hook up the desired timings transitions to specific interaction elements and discuss why with each other and the instructors. 
+
+### Post-Exercise 3 Recap - 10 Minutes
+Recap over how timing and ease can completely change an experience. Go over small aesthetic details and tips and tricks. Discuss what timings and easings are appropriate for what.
+
+## Tools
+[TBD]
+
+### Examples of things you can do with more complex tools
 
 ## Closing
+[TBD]
