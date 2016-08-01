@@ -19,6 +19,12 @@ Things move in real life to represent change across time. A ball rolling across 
 
 [Examples: Settings App]
 
+## Exercise 1 – 15 Minutes
+A framer.js document with a horizontally paginating set of cards. Get into groups of 5 and decide which one works best, which ones are bad, and discuss why. Discuss with instructors and ask questions.
+
+### Post-Exercise 1 Recap
+Go over each of the 5 transitions and animations and discuss the rationales between each one.
+
 ## Mental Models and Interactions
 Mental models are the subconscious models users develop to understand 1) what an app does and 2) how it works.  For example, Snapchat drills in a mental spatial model that works in all directions at once– something pretty unique to their own app.
 
@@ -32,12 +38,22 @@ Standard interaction and animation conventions means user experience is consiste
 
 [Example of Square Cash breaking the mold]
 
+
 ## Transitions vs Motion Design
 In the product design world, most animations are used to show transitions between two states or tie things together across states. 
 
 This is different from motion design which is making motion visually appealing. There is an element of motion design in making transitions visually appealing, but motion design can also refer to an animated advertisement or video.
 
 [Ad example]
+
+## Exercise 2 – 15 Minutes
+A framer.js document with prefilled animations. Students should break into gorups and hook up the desired transitions to specific interaction elements. Should specific buttons trigger modals, pushes, transitions?
+
+### Post-Exercise 2 Recap
+Go over each of the 5 transitions and animations and discuss the rationales between each one.
+
+## Tools
+[TBD]
 
 ## Rules
 Either way, once you’ve created a world with moving things they should all follow the same rules– how things fall or bounce or glide based on the digital material you’ve assigned and its inherent properties. 
@@ -46,9 +62,6 @@ Either way, once you’ve created a world with moving things they should all fol
 
 Once those rules are definied– new rules should be added only after proper vetting and skepticism. Global changes change the inherent nature of everything, like if you added a new physical constant in the real world out of nowhere. Everything is tied together, so be weary of "one-offs”, but at the same time remember that the rules don’t need to be rigid, only consistent.
 
-## Exercise 1 – 15 Minutes
-A framer.js document with a horizontally paginating set of cards. Get into groups of 5 and decide which one works best, which ones are bad, and discuss why. Discuss with instructors and ask questions.
-
-## Exercise 2 – 15 Minutes
-
 ## Exercise 3 – 15 Minutes
+
+## Closing
