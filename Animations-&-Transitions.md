@@ -22,7 +22,7 @@ Things move in real life to represent change across time. A ball rolling across 
 ## Exercise 1 – 15 Minutes
 A framer.js document with a horizontally paginating set of cards. Get into groups of 5 and decide which one works best, which ones are bad, and discuss why. Discuss with instructors and ask questions.
 
-### Post-Exercise 1 Recap
+### Post-Exercise 1 Recap - 10 Minutes
 Go over each of the 5 transitions and animations and discuss the rationales between each one.
 
 ## Mental Models and Interactions
@@ -49,8 +49,8 @@ This is different from motion design which is making motion visually appealing. 
 ## Exercise 2 – 15 Minutes
 A framer.js document with prefilled animations. Students should break into gorups and hook up the desired transitions to specific interaction elements. Should specific buttons trigger modals, pushes, transitions?
 
-### Post-Exercise 2 Recap
-Go over each of the 5 transitions and animations and discuss the rationales between each one.
+### Post-Exercise 2 Recap - 10 Minutes
+Go over each of the buttons and possible transitions and animations and discuss the rationales between each one.
 
 ## Tools
 [TBD]
