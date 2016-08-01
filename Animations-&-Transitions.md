@@ -1,3 +1,4 @@
+# Animations & Transitions
 ### Goal
 The goal this week is to understand and utilize animation as a tool for a consistent and delightful user experience at a basic level.
 
@@ -8,5 +9,46 @@ The goal this week is to understand and utilize animation as a tool for a consis
 * Utilize prototyping tools to 
 
 ### Before The Class
+* Download framer.js
+* View Google Material Design Video
+* View iOS10 Introduction Video
 
 ## Animations, Transitions, and Interactions
+### Why do things move?
+Things move in real life to represent change across time. A ball rolling across a playground across two seconds allows you to track position over time. Similarly, a cursor moving across a screen or view taking over a viewport allows you to track where something comes from, what it does, and where it goes. Animations and transitions are crucial for developing mental models and spatial memory of how an app works. Movement is the basis of modern interaction design.
+
+[Examples: Settings App]
+
+## Mental Models and Interactions
+Mental models are the subconscious models users develop to understand 1) what an app does and 2) how it works.  For example, Snapchat drills in a mental spatial model that works in all directions at once– something pretty unique to their own app.
+
+[Examples: Snapchat]
+
+On the other hand, Settings.app follows a pretty standard iOS mold. It pushes in screens from the right and puts older screens on the left. You could imagine Settings.app looking a bit like this if we blew the views out of the iPhone viewport.
+
+[Screenshot of iPhone with back screen to the left and forward screen to the right]
+
+Standard interaction and animation conventions means user experience is consistent across multiple apps– the tradeoff occasionally being uniqueness, branding, or creativity.
+
+[Example of Square Cash breaking the mold]
+
+## Transitions vs Motion Design
+In the product design world, most animations are used to show transitions between two states or tie things together across states. 
+
+This is different from motion design which is making motion visually appealing. There is an element of motion design in making transitions visually appealing, but motion design can also refer to an animated advertisement or video.
+
+[Ad example]
+
+## Rules
+Either way, once you’ve created a world with moving things they should all follow the same rules– how things fall or bounce or glide based on the digital material you’ve assigned and its inherent properties. 
+
+[Google Material Exmaple]
+
+Once those rules are definied– new rules should be added only after proper vetting and skepticism. Global changes change the inherent nature of everything, like if you added a new physical constant in the real world out of nowhere. Everything is tied together, so be weary of "one-offs”, but at the same time remember that the rules don’t need to be rigid, only consistent.
+
+## Exercise 1 – 15 Minutes
+A framer.js document with a horizontally paginating set of cards. Get into groups of 5 and decide which one works best, which ones are bad, and discuss why. Discuss with instructors and ask questions.
+
+## Exercise 2 – 15 Minutes
+
+## Exercise 3 – 15 Minutes
